@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.private/
+local/
+logo-sources/
+*.log
+*.zip
+*.png
+*.jpg
+*.pdf
+.DS_Store
+Thumbs.db
+.obsidian/

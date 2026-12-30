@@ -1,0 +1,4 @@
+interface:
+  display_name: "Logo 创意与设计"
+  short_description: "从品牌访谈、灵感发散和字形草图到标志制作与应用验证"
+  default_prompt: "使用 $logo-design，按任务匹配四库。新设计先展示编号参考板让我选，再推导原创方向，确认概念后再画。"

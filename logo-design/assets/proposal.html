@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{标题}}</title>
+<style>
+:root{--ink:{{正文色}};--accent:{{强调色}};--paper:{{底纹色}}}
+img,svg{max-width:100%;height:auto}
+.brand img,.brand>svg{width:91%;display:block;margin:auto}
+.test img{width:184px;max-width:57%}
+header,footer,.row{flex-wrap:wrap}
+main{overflow-wrap:anywhere}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:18px/1.8 "Microsoft YaHei","PingFang SC",sans-serif}
+main{width:min(92%,980px);margin:auto}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{border-bottom:2px solid;padding:30px 0 19px;font-size:18px}
+small,.num,footer{font:600 13px/1.6 Arial,"Microsoft YaHei",sans-serif}
+.num{color:var(--accent);margin:36px 0 12px;font-size:16px}
+h1{font-size:50px;line-height:1.35;margin:0 0 12px}
+h1 i{font:italic 28px Georgia;color:var(--accent);margin-left:24px}
+p{margin:0;color:var(--ink)}
+.sheet{display:block;width:100%;background:var(--paper)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin:22px 0}
+h2{font-size:21px;margin:0 0 5px}
+.pair p{font-size:17px}
+.final{border-top:1px solid #ccc;margin-top:32px}
+.brand{text-align:center;padding:56px 0 64px}
+.brand svg{width:91%;display:block;margin:0 auto 26px}
+
+.test{padding:20px 26px;background:var(--paper);display:flex;align-items:center;justify-content:space-between}
+footer{margin:26px 0;color:var(--ink);font-weight:400}
+a{color:inherit}
+@media(max-width:660px){
+body,.pair p{font-size:15px}header{font-size:15px}small,footer{font-size:11px}
+h1{font-size:32px}h1 i{font-size:17px;margin-left:12px}
+.num{margin-top:24px;font-size:14px}.pair{grid-template-columns:1fr;gap:14px}h2{font-size:18px}
+.brand{padding:28px 0 36px}.brand svg{margin-bottom:14px;width:100%}
+.test{padding:15px 10px;flex-wrap:wrap}.test svg{max-width:57%}footer{display:block}
+}
+</style>
+{{内联图形定义}}
+<main>
+<header><b>{{品牌}}　/　标志设计提案</b><small>{{方案编号}}</small></header>
+<div class="num">01　设计思路</div>
+<h1>{{概念名}}<i>{{可选副题}}</i></h1>
+<p>{{灵感与核心判断}}</p>
+<div class="row num">02　设计推演<small>{{推演主题}}</small></div>
+<div class="sheet">{{过程图}}</div>
+<div class="pair">
+<div><h2>{{细节一}}</h2><p>{{画法与理由一}}</p></div>
+<div><h2>{{细节二}}</h2><p>{{画法与理由二}}</p></div>
+</div>
+<p>{{设计理念}}</p>
+<div class="final"><div class="row num">03　标志呈现<small>{{版本说明}}</small></div>
+<div class="brand">{{主标}}</div></div>
+<div class="test"><small>缩小预览　/　单色</small>{{单色缩略图}}</div>
+<footer><span>{{可选出处}}</span><span>{{署名}}</span></footer>
+</main>
+</html>
